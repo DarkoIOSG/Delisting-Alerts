@@ -22,6 +22,7 @@
       "AERO",
       "AEVO",
       "AGLD",
+      "AGPUB",
       "AI",
       "AIGENSYN",
       "AIXBT",
@@ -262,6 +263,7 @@
       "KITE",
       "KMNO",
       "KNC",
+      "KORUB",
       "KSM",
       "KSTRB",
       "LA",
@@ -535,7 +537,6 @@
     "Bybit": [
       "0G",
       "1INCH",
-      "2Z",
       "A",
       "A8",
       "AAPLX",
@@ -584,6 +585,7 @@
       "BBSOL",
       "BCH",
       "BEAM",
+      "BEL",
       "BERA",
       "BICO",
       "BILL",
@@ -713,6 +715,7 @@
       "KCS",
       "KII",
       "KMNO",
+      "KOR",
       "KSM",
       "KUB",
       "LA",
@@ -859,6 +862,7 @@
       "TWT",
       "UMA",
       "UNI",
+      "USAT",
       "USD1",
       "USDC",
       "USDE",
@@ -900,7 +904,6 @@
       "ZAMA",
       "ZBT",
       "ZEN",
-      "ZENT",
       "ZEREBRO",
       "ZETA",
       "ZIG",
@@ -5003,7 +5006,7 @@
       "ZRX"
     ]
   },
-  "last_run": "2026-11-29T04:38:38.680411+00:00",
+  "last_run": "2026-11-29T16:37:18.363909+00:00",
   "pending": {
     "Bybit:BABY": {
       "confirmed": true,
