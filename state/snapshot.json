@@ -682,7 +682,6 @@
       "FOGO",
       "FORT",
       "FRAX",
-      "FTT",
       "G",
       "GALA",
       "GLMR",
@@ -745,6 +744,7 @@
       "MANTRA",
       "MASK",
       "MAVIA",
+      "MCDX",
       "ME",
       "MEE",
       "MEGA",
@@ -806,7 +806,6 @@
       "QNT",
       "QTUM",
       "RATS",
-      "RECALL",
       "RED",
       "RENDER",
       "RESOLV",
@@ -821,6 +820,7 @@
       "SAFE",
       "SAHARA",
       "SAND",
+      "SATS",
       "SC",
       "SCR",
       "SD",
@@ -841,6 +841,7 @@
       "SPK",
       "SPX",
       "SQD",
+      "SSV",
       "STABLE",
       "STETH",
       "STRK",
@@ -5008,7 +5009,7 @@
       "ZRX"
     ]
   },
-  "last_run": "2026-12-19T03:06:43.793348+00:00",
+  "last_run": "2026-12-19T13:42:52.110633+00:00",
   "pending": {
     "Bybit:BABY": {
       "confirmed": true,
