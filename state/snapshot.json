@@ -105,7 +105,6 @@
       "BSPB",
       "BTC",
       "BTTC",
-      "BYDB",
       "C",
       "C98",
       "CAKE",
@@ -312,6 +311,7 @@
       "MUBARAK",
       "MUUB",
       "MVLLB",
+      "NBISB",
       "NEAR",
       "NEIRO",
       "NEO",
@@ -569,6 +569,7 @@
       "ATH",
       "ATOM",
       "AURORA",
+      "AVA",
       "AVAIL",
       "AVAX",
       "AVL",
@@ -686,6 +687,7 @@
       "GRASS",
       "GROVE",
       "GRT",
+      "GRVT",
       "H",
       "HAEDAL",
       "HBAR",
@@ -705,7 +707,6 @@
       "INJ",
       "IO",
       "JASMY",
-      "JST",
       "JTO",
       "JUP",
       "JUV",
@@ -796,6 +797,7 @@
       "QNT",
       "QTUM",
       "RATS",
+      "RECALL",
       "RED",
       "RENDER",
       "RESOLV",
@@ -811,7 +813,6 @@
       "SAHARA",
       "SAND",
       "SC",
-      "SCR",
       "SEI",
       "SENT",
       "SHIB",
@@ -835,7 +836,6 @@
       "STRK",
       "STX",
       "SUI",
-      "SUN",
       "SUPRA",
       "SUSHI",
       "SWELL",
@@ -3715,7 +3715,6 @@
       "MTX",
       "MUBARAK",
       "MUON",
-      "MUX",
       "MYRO",
       "NAKA",
       "NAORIS",
@@ -4979,7 +4978,7 @@
       "ZRX"
     ]
   },
-  "last_run": "2026-12-24T20:57:08.164881+00:00",
+  "last_run": "2026-12-25T03:53:12.299949+00:00",
   "pending": {
     "Bybit:A8": {
       "confirmed": true,
@@ -4988,6 +4987,10 @@
     "Bybit:BABY": {
       "confirmed": true,
       "first_missing_run": "2026-07-19T01:46:26.493427+00:00"
+    },
+    "Bybit:SCR": {
+      "confirmed": false,
+      "first_missing_run": "2026-12-25T03:53:12.175927+00:00"
     },
     "KuCoin:SUP": {
       "confirmed": true,
