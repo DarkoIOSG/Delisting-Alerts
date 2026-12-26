@@ -311,6 +311,7 @@
       "MUBARAK",
       "MUUB",
       "MVLLB",
+      "NBISB",
       "NEAR",
       "NEIRO",
       "NEO",
@@ -626,7 +627,6 @@
       "COOK",
       "COOKIE",
       "CORE",
-      "CORN",
       "CRCLX",
       "CRV",
       "CSPR",
@@ -830,7 +830,6 @@
       "SPK",
       "SPX",
       "SQD",
-      "SSV",
       "STABLE",
       "STETH",
       "STRK",
@@ -4980,7 +4979,7 @@
       "ZRX"
     ]
   },
-  "last_run": "2026-12-26T03:50:51.763390+00:00",
+  "last_run": "2026-12-26T14:33:55.695506+00:00",
   "pending": {
     "Bybit:A8": {
       "confirmed": true,
