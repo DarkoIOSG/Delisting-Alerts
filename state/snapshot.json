@@ -260,7 +260,6 @@
       "KITE",
       "KMNO",
       "KNC",
-      "KORUB",
       "KSM",
       "KSTRB",
       "LA",
@@ -312,7 +311,6 @@
       "MUBARAK",
       "MUUB",
       "MVLLB",
-      "NBISB",
       "NEAR",
       "NEIRO",
       "NEO",
@@ -585,6 +583,7 @@
       "BARD",
       "BASED",
       "BAT",
+      "BB",
       "BBSOL",
       "BCH",
       "BEAM",
@@ -729,6 +728,7 @@
       "LRC",
       "LTC",
       "LUNA",
+      "LUNC",
       "MAGIC",
       "MANA",
       "MANTA",
@@ -4980,7 +4980,7 @@
       "ZRX"
     ]
   },
-  "last_run": "2026-12-25T21:00:04.195134+00:00",
+  "last_run": "2026-12-26T03:50:51.763390+00:00",
   "pending": {
     "Bybit:A8": {
       "confirmed": true,
