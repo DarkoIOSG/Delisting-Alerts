@@ -235,7 +235,6 @@
       "IGVB",
       "ILV",
       "IMX",
-      "INIT",
       "INJ",
       "INTCB",
       "INTWB",
@@ -316,6 +315,7 @@
       "MUBARAK",
       "MUUB",
       "MVLLB",
+      "NBISB",
       "NEAR",
       "NEIRO",
       "NEO",
@@ -629,7 +629,6 @@
       "CLOUD",
       "COINX",
       "COMP",
-      "COOK",
       "COOKIE",
       "CORE",
       "CORN",
@@ -692,7 +691,6 @@
       "GRASS",
       "GROVE",
       "GRT",
-      "GRVT",
       "H",
       "HAEDAL",
       "HBAR",
@@ -713,6 +711,7 @@
       "INJ",
       "IO",
       "JASMY",
+      "JST",
       "JTO",
       "JUP",
       "JUV",
@@ -4987,7 +4986,7 @@
       "ZRX"
     ]
   },
-  "last_run": "2026-12-28T18:19:16.666327+00:00",
+  "last_run": "2026-12-29T05:17:50.521251+00:00",
   "pending": {
     "Bybit:A8": {
       "confirmed": true,
