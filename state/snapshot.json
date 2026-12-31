@@ -173,6 +173,7 @@
       "EUL",
       "EUR",
       "EURI",
+      "EWJB",
       "EWTB",
       "EWZB",
       "EWZSB",
@@ -308,7 +309,6 @@
       "MOVE",
       "MRNAB",
       "MRVLB",
-      "MSFTB",
       "MSTRB",
       "MTL",
       "MUB",
@@ -553,7 +553,6 @@
       "ACS",
       "ADA",
       "AERO",
-      "AEVO",
       "AGLD",
       "AIOZ",
       "AIXBT",
@@ -758,7 +757,6 @@
       "MNT",
       "MOCA",
       "MOG",
-      "MON",
       "MORPHO",
       "MOVE",
       "MOVR",
@@ -766,7 +764,6 @@
       "MX",
       "NAVX",
       "NEAR",
-      "NEIROCTO",
       "NEWT",
       "NEXO",
       "NFT",
@@ -793,7 +790,6 @@
       "PONS",
       "POPCAT",
       "PORTAL",
-      "PRIME",
       "PROVE",
       "PSG",
       "PUFFER",
@@ -819,7 +815,6 @@
       "SAFE",
       "SAHARA",
       "SAND",
-      "SC",
       "SCR",
       "SEI",
       "SENT",
@@ -862,6 +857,7 @@
       "TRUMP",
       "TRX",
       "TSLAX",
+      "TWT",
       "UMA",
       "UNI",
       "USAT",
@@ -872,6 +868,7 @@
       "USDS",
       "USDT",
       "USDTB",
+      "USDY",
       "USTC",
       "VANA",
       "VELO",
@@ -3761,6 +3758,7 @@
       "O",
       "OBI",
       "OBT",
+      "OCN",
       "OFC",
       "OGN",
       "ON",
@@ -4863,6 +4861,7 @@
       "POL",
       "POLYX",
       "PONS",
+      "POPCAT",
       "POWR",
       "PRL",
       "PROM",
@@ -4938,6 +4937,7 @@
       "TRUMP",
       "TRUST",
       "TRX",
+      "TURBO",
       "TUSD",
       "UNI",
       "UP2",
@@ -4946,6 +4946,7 @@
       "USDC",
       "USDE",
       "USDG",
+      "USDGO",
       "USDP",
       "USDS",
       "USDT",
@@ -4988,7 +4989,7 @@
       "ZRX"
     ]
   },
-  "last_run": "2026-12-31T04:21:08.098680+00:00",
+  "last_run": "2026-12-31T15:52:55.537622+00:00",
   "pending": {
     "Bybit:A8": {
       "confirmed": true,
@@ -4997,6 +4998,10 @@
     "Bybit:BABY": {
       "confirmed": true,
       "first_missing_run": "2026-07-19T01:46:26.493427+00:00"
+    },
+    "Bybit:MON": {
+      "confirmed": false,
+      "first_missing_run": "2026-12-31T15:52:55.452542+00:00"
     },
     "KuCoin:SUP": {
       "confirmed": true,
