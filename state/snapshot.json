@@ -33,7 +33,6 @@
       "ALPINE",
       "ALT",
       "AMATB",
-      "AMCB",
       "AMDB",
       "AMP",
       "AMZNB",
@@ -307,6 +306,7 @@
       "MON",
       "MORPHO",
       "MOVE",
+      "MRNAB",
       "MRVLB",
       "MSFTB",
       "MSTRB",
@@ -504,6 +504,7 @@
       "WBETH",
       "WBTC",
       "WCT",
+      "WDCB",
       "WENB",
       "WIF",
       "WIN",
@@ -735,6 +736,7 @@
       "LTC",
       "LUNA",
       "LUNC",
+      "MAGIC",
       "MANA",
       "MANTA",
       "MANTRA",
@@ -1361,7 +1363,6 @@
       "ACS",
       "ACT",
       "ACU",
-      "ACX",
       "ADA",
       "ADA3L",
       "ADA3S",
@@ -4988,7 +4989,7 @@
       "ZRX"
     ]
   },
-  "last_run": "2026-12-31T21:39:00.726736+00:00",
+  "last_run": "2027-01-01T04:39:33.638681+00:00",
   "pending": {
     "Bybit:A8": {
       "confirmed": true,
